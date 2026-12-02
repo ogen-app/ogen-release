@@ -33,7 +33,7 @@ services:
     railwayServiceId: "c2cac54b-d99c-406d-b18e-dde5d6512e84"
   river-service:
     image: ghcr.io/ogen-app/river-service
-    build: 37
+    build: 42
     repo: ogen-app/river-service
     # One image, two Railway services: light queues, then heavy.
     railwayServiceIds:
@@ -41,17 +41,17 @@ services:
       - "a3ee20b2-a0d3-4912-8466-e78c22abd9a7"
   api:
     image: ghcr.io/ogen-app/ogen
-    build: 1553
+    build: 1596
     repo: ogen-app/ogen
     railwayServiceId: "93fba1b2-580e-45fa-9321-11bfee4a0d84"
   harbor:
     image: ghcr.io/ogen-app/harbor
-    build: 242
+    build: 253
     repo: ogen-app/harbor
     railwayServiceId: "2e9bcf39-1e57-4c64-8abb-884096fe7c4b"
   ui:
     image: ghcr.io/ogen-app/ui
-    build: 995
+    build: 1028
     repo: ogen-app/ui
     railwayServiceId: "9a557a20-f8f2-4b37-95fd-18c03421933b"
 
