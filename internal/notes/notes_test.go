@@ -66,6 +66,8 @@ func sources() *fake {
 				commit("bbbbbbb1", "CON-530: the thing's screen"),
 				commit("bbbbbbb2", "CON-9999: an id Linear doesn't know"),
 				commit("bbbbbbb3", "Mention CON-1 later in the subject"),
+				commit("bbbbbbb4", "fix(thing): the thing's dialog (CON-530)"),
+				commit("bbbbbbb5", "fix(bug): the bug's screen (CON-531) (#12)"),
 			},
 		},
 		issues: map[string]linear.Issue{
@@ -85,7 +87,8 @@ func TestCollect(t *testing.T) {
 		strings.Join(n.Features[0].Services, ",") != "api,ui" {
 		t.Errorf("features = %+v", n.Features)
 	}
-	if len(n.Fixes) != 1 || n.Fixes[0].Issue.Identifier != "CON-531" {
+	if len(n.Fixes) != 1 || n.Fixes[0].Issue.Identifier != "CON-531" ||
+		strings.Join(n.Fixes[0].Services, ",") != "api,ui" {
 		t.Errorf("fixes = %+v", n.Fixes)
 	}
 	if len(n.Other) != 1 || n.Other[0].Issue.Identifier != "CON-9999" || n.Other[0].Issue.ID != "" {
@@ -105,6 +108,25 @@ func TestCollect(t *testing.T) {
 	}
 }
 
+func TestSubjectIDs(t *testing.T) {
+	for _, tc := range []struct{ subject, want string }{
+		{"CON-1: add the thing", "CON-1"},
+		{"CON-1, CON-2: fix and follow-up", "CON-1, CON-2"},
+		{"fix(posts): keep the draft (CON-545)", "CON-545"},
+		{"fix(posts): keep the draft (CON-545, CON-546)", "CON-545, CON-546"},
+		{"fix(posts): keep the draft (CON-545) (#335)", "CON-545"},
+		{"CON-1: follow-up to (CON-2)", "CON-1"},
+		{"Mention CON-1 later in the subject", ""},
+		{"fix(x): mention (CON-1) mid-subject", ""},
+		{"feat(i18n): add Ukrainian (#336)", ""},
+		{"Tidy the README", ""},
+	} {
+		if got := subjectIDs(tc.subject); got != tc.want {
+			t.Errorf("subjectIDs(%q) = %q, want %q", tc.subject, got, tc.want)
+		}
+	}
+}
+
 func TestRender(t *testing.T) {
 	n, err := Collect(t.Context(), sources(), changes)
 	if err != nil {
@@ -113,7 +135,7 @@ func TestRender(t *testing.T) {
 	got := Render(2, false, changes, n)
 	for _, want := range []string{
 		"## Ogen 2\n\n### Features\n\n- [CON-530](https://linear.app/ogen/issue/CON-530) The thing · api, ui\n",
-		"### Fixes\n\n- [CON-531](https://linear.app/ogen/issue/CON-531) The bug · api\n",
+		"### Fixes\n\n- [CON-531](https://linear.app/ogen/issue/CON-531) The bug · api, ui\n",
 		"### Other\n\n- CON-9999 · ui\n- [`aaaaaaa`](https://github.com/c/aaaaaaa3) Tidy the README · api\n",
 		"### Builds\n\n| Service | Build |\n| --- | --- |\n| api | 1552 → 1560 |\n| ui | 994 → 1001 |\n| harbor | 250 (new) |\n",
 	} {

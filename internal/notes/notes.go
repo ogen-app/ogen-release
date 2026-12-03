@@ -3,8 +3,9 @@
 //
 // For every service whose build changed it reads the two images' revision
 // labels, lists the commits between them in the service's repo, collects the
-// CON-NN ids at the start of their subjects, and looks each one up in Linear.
-// Repos use "CON-NN: …" subjects, not Conventional Commits.
+// CON-NN ids in their subjects, and looks each one up in Linear. A subject
+// names its ids first ("CON-NN: …") or, in Conventional Commits, last
+// ("fix(x): … (CON-NN)").
 package notes
 
 import (
@@ -68,8 +69,20 @@ func (n Notes) Issues() []linear.Issue {
 	return out
 }
 
-// idsRE matches the CON ids a subject starts with: "CON-1: …", "CON-1, CON-2: …".
-var idsRE = regexp.MustCompile(`^CON-\d+(?:\s*,\s*CON-\d+)*`)
+// idsRE matches the CON ids a subject starts with ("CON-1: …", "CON-1, CON-2:
+// …") or ends with in parentheses ("fix(x): … (CON-1)"), where a squash merge
+// may add the PR number after them ("… (CON-1) (#12)"). An id elsewhere in the
+// subject is a mention, not the commit's issue.
+var idsRE = regexp.MustCompile(`^(CON-\d+(?:\s*,\s*CON-\d+)*)|\((CON-\d+(?:\s*,\s*CON-\d+)*)\)(?:\s*\(#\d+\))?\s*$`)
+
+// subjectIDs returns the CON ids a commit subject is for, as idsRE finds them.
+func subjectIDs(subject string) string {
+	m := idsRE.FindStringSubmatch(subject)
+	if m == nil {
+		return ""
+	}
+	return cmp.Or(m[1], m[2])
+}
 
 // Collect reads the notes for the changed builds. Added and removed services
 // have no earlier or later build to compare, so they appear only in the build
@@ -96,7 +109,7 @@ func Collect(ctx context.Context, src Sources, changes []Change) (Notes, error) 
 			return Notes{}, fmt.Errorf("%s: %w", c.Service, err)
 		}
 		for _, cm := range commits {
-			found := idsRE.FindString(cm.Subject)
+			found := subjectIDs(cm.Subject)
 			if found == "" {
 				n.Commits = append(n.Commits, Commit{Service: c.Service, Commit: cm})
 				continue
