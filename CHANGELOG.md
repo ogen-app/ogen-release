@@ -1,5 +1,69 @@
 # Changelog
 
+## Ogen 6
+
+### Features
+
+- [CON-437](https://linear.app/ogen/issue/CON-437/harbor-tenant-lifecycle-tab-on-tenants-progress-stages-health-stuck) Harbor: Tenant lifecycle tab on /tenants (progress stages, health, stuck tenants) · harbor
+
+### Improvements
+
+- [CON-355](https://linear.app/ogen/issue/CON-355/harbor-edit-per-post-type-canvas-sizes-in-the-platform-catalog) Harbor — edit per-post-type canvas sizes in the platform catalog · api, harbor
+- [CON-475](https://linear.app/ogen/issue/CON-475/posts-list-text-search-text-in-the-posts-filter) Posts list: text search (text=) in the posts filter · api
+- [CON-530](https://linear.app/ogen/issue/CON-530/move-ogen-code-review-from-coderabbit-to-greptile) Move ogen code review from CodeRabbit to Greptile · api, harbor
+- [CON-547](https://linear.app/ogen/issue/CON-547/post-image-attachments-smaller-display-copy-for-the-calendar-and-cards) Post image attachments: smaller display copy for the calendar and cards, and cacheable image URLs · river-service, api
+- [CON-548](https://linear.app/ogen/issue/CON-548/ui-draw-post-images-from-the-small-display-copy-in-the-calendar-cards) UI: draw post images from the small display copy in the calendar, cards and editor · api
+
+### Fixes
+
+- [CON-537](https://linear.app/ogen/issue/CON-537/a-new-markdown-assets-summary-and-ideas-run-while-it-is-still-being) A new Markdown asset's Summary and Ideas run while it is still being written, and always fail · ui
+- [CON-538](https://linear.app/ogen/issue/CON-538/a-new-post-starts-as-text-instead-of-auto-and-auto-hides-controls-such) A new post starts as "text" instead of "auto", and "auto" hides controls such as adding images · ui
+- [CON-544](https://linear.app/ogen/issue/CON-544/asking-about-one-week-makes-the-assistant-list-problems-for-the-whole) Asking about one week makes the assistant list problems for the whole campaign · api
+- [CON-546](https://linear.app/ogen/issue/CON-546/process-image-process-audio-retry-forever-when-the-asset-was-deleted) process_image / process_audio retry forever when the asset was deleted before the job ran · api
+- [CON-549](https://linear.app/ogen/issue/CON-549/new-device-login-alert-fires-repeatedly-for-the-same-browser-on-the) New-device login alert fires repeatedly for the same browser on the same network · api
+
+### Other
+
+- [CON-531](https://linear.app/ogen/issue/CON-531/polar-billing-ogen-dev-plan-proto-adapter-core-plan-changes-admin) Polar billing — Ogen dev plan (proto, adapter + core, plan changes, admin + cutover, river-service, contract) · river-service, api
+- [CON-532](https://linear.app/ogen/issue/CON-532/polar-billing-harbor-dev-plan-billingv1-renames-product-mapping) Polar billing — Harbor dev plan (billing.v1 renames, product mapping, cutover scope, Polar copy, P&L vendor + FX) · harbor
+- [CON-534](https://linear.app/ogen/issue/CON-534/ui-text-search-on-the-posts-lists-and-the-calendar-text-in-the-posts) UI: text search on the posts lists and the calendar (text= in the posts filter) · ui
+- [`00104c0`](https://github.com/ogen-app/ogen/commit/00104c01cd53ac80ae5705e6c8d8090061f6a145) Signed-in hint cookie for the marketing site · api
+- [`40b63af`](https://github.com/ogen-app/ogen/commit/40b63afc27ac4b2b4c0996ebe2ff0cb2f98b1583) Signed-in hint: address review: the hint is always Secure, since it only exists on a real parent domain served over HTTPS, and its script-readable flag is marked as intended for Sonar · api
+- [`fb66a91`](https://github.com/ogen-app/ogen/commit/fb66a9126d0b73d66b4a1fdb56836c77dc8186b8) Signed-in hint: address review: the logout test checks the hint's negative Max-Age, since a cleared hint is sent without Expires; the unused clear Expires is gone, and the docs say a server-side session end leaves the hint for the web app to clear · api
+- [`3b59987`](https://github.com/ogen-app/harbor/commit/3b59987696373c4d3e424fba9f18b0af4cf1751f) make test-remote runs the Go suite on another Mac over SSH · harbor
+- [`054c443`](https://github.com/ogen-app/harbor/commit/054c44348a0f871983c70348294f0a0da92e7529) address review: the remote dir is keyed by the checkout's full path and safe to pass unquoted · harbor
+- [`cc4079e`](https://github.com/ogen-app/ui/commit/cc4079ea51ea071c93e9120ee6a535806fbd0186) Setup: a document that couldn't be read is uploaded again, and a retry keeps its card (#318) · ui
+- [`5f3fb23`](https://github.com/ogen-app/ui/commit/5f3fb237a621e33250df068659ef96787d5bd9b6) Selections: one line in the list's head, never a floating bar (#321) · ui
+- [`e556dce`](https://github.com/ogen-app/ui/commit/e556dce632e0b1d2a9b5b5af80734b8f28699059) One type scale, and every button on a shared primitive with one rule per Ogen action (#319) · ui
+- [`d44d4cc`](https://github.com/ogen-app/ui/commit/d44d4ccf0f808e3eac905062884a4caeab6a892a) Series: a campaign's own stopped series can be added again (#324) · ui
+- [`9b22030`](https://github.com/ogen-app/ui/commit/9b220300b34cac79506fd2448da675bb29aac54a) Previews: a feed image keeps its own shape, cropped only where the network crops it (#325) · ui
+- [`7c674b0`](https://github.com/ogen-app/ui/commit/7c674b030aeace02da42b11df48b9893c2078f43) Post Overview: a long value truncates instead of scrolling the tab, and View post gets its own line (#327) · ui
+- [`ac86dbf`](https://github.com/ogen-app/ui/commit/ac86dbf430261cf00d8b9b65c24ca3a553051e9e) A locked platform tile says what to do, and campaign settings lead to the workspace's (#326) · ui
+- [`ea61921`](https://github.com/ogen-app/ui/commit/ea61921389e682a83210b990b4d5d87867698937) Posts list: a published post shows when it went out, not "Not scheduled" (#328) · ui
+- [`51c2148`](https://github.com/ogen-app/ui/commit/51c21485137d738d236340bbb1d65a614d01afc9) chore(deps): Bump the tanstack group with 2 updates · ui
+- [`046e184`](https://github.com/ogen-app/ui/commit/046e184284383293077b3d85442b6526edae0d3d) chore(deps-dev): Bump typescript-eslint · ui
+- [`4710e88`](https://github.com/ogen-app/ui/commit/4710e887c85bd54ec60b6bac9b20c2badcfcd36f) chore(deps-dev): Bump the dev-minor-patch group with 3 updates · ui
+- [`582d8ae`](https://github.com/ogen-app/ui/commit/582d8aeb6aaaf81d259a5b57e37f2e05a04304de) chore(deps-dev): Bump @sentry/vite-plugin from 5.4.0 to 11.19.0 · ui
+- [`b2f0152`](https://github.com/ogen-app/ui/commit/b2f0152b3172985bc9269c2c4a93045cb4c9fce8) chore(deps): Bump @hookform/resolvers from 5.9.1 to 7.0.9 · ui
+- [`9bf9ebe`](https://github.com/ogen-app/ui/commit/9bf9ebec3bed7c4639e136a723dc9924ed7a9d30) chore(ci): run Dependabot monthly instead of weekly (#334) · ui
+- [`6d0a96f`](https://github.com/ogen-app/ui/commit/6d0a96f3cd7a341cc24d8233bb7627ba10855e54) fix(posts): keep one copy of prosemirror-model so pasting formatted text works (CON-545) (#335) · ui
+- [`c0b18b9`](https://github.com/ogen-app/ui/commit/c0b18b9b0d1a4538a06f2a38e07ee4ca9ce73bd6) feat(i18n): add Ukrainian, released for the beta testers (#336) · ui
+- [`b47c193`](https://github.com/ogen-app/ui/commit/b47c19395c3a4486a6ffd11f0f4cd8c6f8010fa6) chore(deps): Bump @hugeicons/core-free-icons from 4.3.5 to 4.4.0 · ui
+- [`e442788`](https://github.com/ogen-app/ui/commit/e442788918e873798849c3f8df590da45c7ef7d9) chore(deps): Bump zod from 4.5.4 to 4.6.7 · ui
+- [`f2d5005`](https://github.com/ogen-app/ui/commit/f2d500567530924d6ae411c484216b004fc1a778) chore(deps): Bump prosemirror-view from 1.42.6 to 1.44.0 · ui
+- [`d421534`](https://github.com/ogen-app/ui/commit/d421534cddad6f82ff1576a9c96d6935fcd9a186) chore(deps-dev): Bump the dev-minor-patch group across 1 directory with 4 updates · ui
+- [`6e30f8c`](https://github.com/ogen-app/ui/commit/6e30f8c6cf4bd9a92c78151e5111dc6427b44232) chore(posts): draw post images from the small display copy (CON-548) · ui
+- [`7f4b8dd`](https://github.com/ogen-app/ui/commit/7f4b8dd5bf87a6cf10bd390f26711f0c7e2cb243) fix(posts): retry an image whose URL was refreshed, and only covers a list carries (CON-548) · ui
+
+### Builds
+
+| Service | Build |
+| --- | --- |
+| river-service | 37 → 42 |
+| api | 1569 → 1597 |
+| harbor | 242 → 253 |
+| ui | 1001 → 1028 |
+
 ## Ogen 5
 
 ### Fixes
