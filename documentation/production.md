@@ -52,8 +52,8 @@ since the last release, it closes the PR.
 **2. Review the Release PR.** Its description is the release notes:
 
 - **Features**, **Improvements**, **Fixes**: the Linear issues (labels Feature, Improvement, Bug)
-  whose `CON-NN` ids start the commit subjects between each service's old and new build, and the
-  services they touched;
+  whose `CON-NN` ids start the commit subjects between each service's old and new build
+  (`CON-NN: …`) or end them in parentheses (`fix(x): … (CON-NN)`), and the services they touched;
 - **Other**: issues with none of those labels, ids Linear doesn't know, and commits without a CON id;
 - **Builds**: the table, e.g. `api 1552 → 1560`, new services, removed ones.
 
