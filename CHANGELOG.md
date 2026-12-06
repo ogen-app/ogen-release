@@ -1,5 +1,45 @@
 # Changelog
 
+## Ogen 7
+
+### Features
+
+- [CON-543](https://linear.app/ogen/issue/CON-543/plugin-api-serve-figma-plugin-storage-urls-from-assetsgetogencom) Plugin API: serve Figma plugin storage URLs from assets.getogen.com instead of R2's S3 host · api
+- [CON-555](https://linear.app/ogen/issue/CON-555/api-split-a-long-post-into-a-thread-in-place-and-when-duplicating-to-x) API: split a long post into a thread, in place and when duplicating to X or Threads · api
+- [CON-557](https://linear.app/ogen/issue/CON-557/ui-show-a-thread-as-a-thread-labelled-seams-in-the-editor-numbered-and) UI: show a thread as a thread — labelled seams in the editor, numbered and linked preview · ui
+- [CON-558](https://linear.app/ogen/issue/CON-558/ui-split-into-a-thread-button-for-long-posts-on-x-and-threads) UI: "Split into a thread" button for long posts on X and Threads · ui
+- [CON-584](https://linear.app/ogen/issue/CON-584/ui-thread-editor-b1-one-page-numbered-down-a-thread-line-replaces-the) UI: thread editor B1 — one page numbered down a thread line (replaces the CON-557 seams) · ui
+
+### Improvements
+
+- [CON-550](https://linear.app/ogen/issue/CON-550/social-account-avatars-are-never-shown-the-api-reads-zernios-avatarurl) Social account avatars are never shown: the API reads Zernio's `avatarUrl`, but Zernio sends `profilePicture` · api, ui
+- [CON-553](https://linear.app/ogen/issue/CON-553/api-thread-preview-reports-each-posts-position-break-and-problems) API: thread preview reports each post's position, break and problems; rules expose the post cap; gate catches dividers in a single post · api
+- [CON-554](https://linear.app/ogen/issue/CON-554/post-assistant-keep-a-threads-breaks-when-rewriting-and-rewrite-a-long) Post assistant: keep a thread's breaks when rewriting, and rewrite a long post as a thread · api
+- [CON-556](https://linear.app/ogen/issue/CON-556/ui-thread-composer-hardening-for-beta-error-states-one-verdict-copy) UI: thread composer hardening for beta (error states, one verdict, copy, cap, dividers in Auto, count on cards) · ui
+- [CON-585](https://linear.app/ogen/issue/CON-585/ui-thread-drift-fixes-for-beta-media-in-one-place-preview-states-split) UI: thread drift fixes for beta — media in one place, preview states, split offer, lock line · ui
+- [CON-586](https://linear.app/ogen/issue/CON-586/api-thread-drift-fixes-for-beta-one-post-clone-merge-intent-explicit) API: thread drift fixes for beta — one-post clone, merge intent, explicit thread targets, planned posts, tests · api
+- [CON-587](https://linear.app/ogen/issue/CON-587/social-account-avatars-still-dont-show-zernios-picture-links-expire) Social account avatars still don't show: Zernio's picture links expire and Zernio never refreshes them, so copy the picture to our storage · api
+
+### Fixes
+
+- [CON-537](https://linear.app/ogen/issue/CON-537/a-new-markdown-assets-summary-and-ideas-run-while-it-is-still-being) A new Markdown asset's Summary and Ideas run while it is still being written, and always fail · api
+- [CON-541](https://linear.app/ogen/issue/CON-541/generated-threads-posts-arent-broken-into-readable-pieces) Generated Threads posts aren't broken into readable pieces · api
+- [CON-561](https://linear.app/ogen/issue/CON-561/post-screen-shows-no-history-recorded-and-no-typical-yet-on-every-post) Post screen shows "No history recorded" and "no typical yet" on every post: it reads the CON-93 endpoint and hard-codes an empty series · ui
+- [CON-583](https://linear.app/ogen/issue/CON-583/analytics-never-refresh-for-manually-published-posts-confirmed-with) Analytics never refresh for manually published posts confirmed with verify-external · api
+
+### Other
+
+- [CON-560](https://linear.app/ogen/issue/CON-560/dev-tooling-run-only-the-affected-go-packages-on-mac2-instead-of-the) Dev tooling: run only the affected Go packages on mac2 instead of the whole suite · api
+- [CON-562](https://linear.app/ogen/issue/CON-562/post-analytics-redrawn-one-what-happened-card-instead-of-a-stack-of) Post analytics, redrawn: one "What happened" card instead of a stack of per-measure cards · ui
+- [CON-563](https://linear.app/ogen/issue/CON-563/api-post-statistics-returns-the-usual-range-over-time-and-the-posts) API: post statistics returns the usual range over time and the post's half-life (typical_series, cards[].typical, lifespan) · api
+
+### Builds
+
+| Service | Build |
+| --- | --- |
+| api | 1597 → 1626 |
+| ui | 1028 → 1070 |
+
 ## Ogen 6
 
 ### Features
