@@ -1,5 +1,40 @@
 # Changelog
 
+## Ogen 8
+
+### Features
+
+- [CON-589](https://linear.app/ogen/issue/CON-589/api-telegram-channels-and-groups-connect-through-the-bot-publish-edit) API: Telegram channels and groups — connect through the bot, publish, edit live posts, roll out by group · api
+- [CON-590](https://linear.app/ogen/issue/CON-590/api-pinterest-publishing-connect-with-board-selection-boards-pin) API: Pinterest publishing — connect with board selection, boards, pin fields (board, link, cover, AI label), pin checks, 2:3 crop, account insights · api
+- [CON-591](https://linear.app/ogen/issue/CON-591/ui-pinterest-connect-with-a-default-board-post-to-selector-with-board) UI: Pinterest — connect with a default board, “Post to” selector with board picker, pin editor (link, cover, AI label), checks, preview, 2:3 crop, pin analytics · ui
+- [CON-592](https://linear.app/ogen/issue/CON-592/ui-telegram-channels-and-groups-connect-dialog-chat-selector-and) UI: Telegram channels and groups — connect dialog, chat selector and topics, Telegram editor and preview, live edit, no-stats analytics · ui
+- [CON-593](https://linear.app/ogen/issue/CON-593/harbor-choose-which-workspaces-see-a-platform-group-allowlist-and-edit) Harbor: choose which workspaces see a platform (group allowlist) and edit Telegram's new catalog flags · harbor
+- [CON-600](https://linear.app/ogen/issue/CON-600/feedback-api-in-app-form-attachments-your-feedback-prompts-and) Feedback API: in-app form, attachments, Your feedback, prompts and Assistant thumbs · api
+
+### Improvements
+
+- [CON-582](https://linear.app/ogen/issue/CON-582/keyboard-shortcuts-one-table-and-one-rule-drop-b-jkx-on-every-list) Keyboard shortcuts: one table and one rule, drop ⌘B, j/k/x on every list, section icons in the cheat sheet · ui
+- [CON-598](https://linear.app/ogen/issue/CON-598/api-the-plan-reads-return-each-tiers-display-name-so-a-rename-in) API: the plan reads return each tier's display name, so a rename in Harbor reaches the app · api
+
+### Fixes
+
+- [CON-514](https://linear.app/ogen/issue/CON-514/a-campaign-cant-run-without-an-end-date-evergreen-needs-only-a-start) A campaign can't run without an end date — evergreen needs only a start date · api
+- [CON-539](https://linear.app/ogen/issue/CON-539/theres-no-way-to-stop-idea-generation-for-something-i-upload) There's no way to stop idea generation for something I upload · api
+- [CON-540](https://linear.app/ogen/issue/CON-540/an-evergreen-campaign-gets-complex-launch-style-phases) An evergreen campaign gets complex launch-style phases · api
+- [CON-594](https://linear.app/ogen/issue/CON-594/api-assistant-shows-the-whole-post-as-a-strike-through-diff-after-a) API: assistant shows the whole post as a strike-through diff after a rewrite · api
+- [CON-595](https://linear.app/ogen/issue/CON-595/ui-the-posts-what-happened-card-drifts-from-con-562-123percent) UI: the post's "What happened" card drifts from CON-562 — 123% engagement rate, an unexplained missing band, a body-text lead sentence, no y-axis · ui
+- [CON-596](https://linear.app/ogen/issue/CON-596/api-engagement-rate-is-zernios-percentage-of-impressions-but-every) API: engagement_rate is Zernio's percentage of impressions, but every reader and the post's usual range treat it as a fraction of reach · api
+- [CON-599](https://linear.app/ogen/issue/CON-599/api-the-calendar-check-reports-gaps-in-the-past-and-counts-published) API: the calendar check reports gaps in the past, and counts published posts as nothing planned · api
+- [CON-608](https://linear.app/ogen/issue/CON-608/ui-turn-off-idea-generation-for-an-asset) UI: turn off idea generation for an asset · ui
+
+### Builds
+
+| Service | Build |
+| --- | --- |
+| api | 1626 → 1669 |
+| harbor | 253 → 255 |
+| ui | 1070 → 1096 |
+
 ## Ogen 7
 
 ### Features
