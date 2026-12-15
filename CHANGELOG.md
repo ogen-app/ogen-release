@@ -1,5 +1,54 @@
 # Changelog
 
+## Ogen 8
+
+### Features
+
+- [CON-589](https://linear.app/ogen/issue/CON-589/api-telegram-channels-and-groups-connect-through-the-bot-publish-edit) API: Telegram channels and groups — connect through the bot, publish, edit live posts, roll out by group · api
+- [CON-590](https://linear.app/ogen/issue/CON-590/api-pinterest-publishing-connect-with-board-selection-boards-pin) API: Pinterest publishing — connect with board selection, boards, pin fields (board, link, cover, AI label), pin checks, 2:3 crop, account insights · api
+- [CON-591](https://linear.app/ogen/issue/CON-591/ui-pinterest-connect-with-a-default-board-post-to-selector-with-board) UI: Pinterest — connect with a default board, “Post to” selector with board picker, pin editor (link, cover, AI label), checks, preview, 2:3 crop, pin analytics · ui
+- [CON-592](https://linear.app/ogen/issue/CON-592/ui-telegram-channels-and-groups-connect-dialog-chat-selector-and) UI: Telegram channels and groups — connect dialog, chat selector and topics, Telegram editor and preview, live edit, no-stats analytics · ui
+- [CON-593](https://linear.app/ogen/issue/CON-593/harbor-choose-which-workspaces-see-a-platform-group-allowlist-and-edit) Harbor: choose which workspaces see a platform (group allowlist) and edit Telegram's new catalog flags · harbor
+- [CON-600](https://linear.app/ogen/issue/CON-600/feedback-api-in-app-form-attachments-your-feedback-prompts-and) Feedback API: in-app form, attachments, Your feedback, prompts and Assistant thumbs · api
+- [CON-601](https://linear.app/ogen/issue/CON-601/feedback-admin-grpc-feedbackadminservice-for-harbor-triage-replies) Feedback admin gRPC: FeedbackAdminService for Harbor (triage, replies, notifications, Linear snapshot, Insights) · api
+- [CON-602](https://linear.app/ogen/issue/CON-602/ui-send-feedback-sheet-attachments-your-feedback-prompts-and-assistant) ui: Send feedback sheet, attachments, Your feedback, prompts and Assistant thumbs · api, ui
+- [CON-603](https://linear.app/ogen/issue/CON-603/harbor-api-feedback-inbox-endpoints-over-feedbackadminservice-reply) Harbor API: feedback inbox endpoints over FeedbackAdminService (+ reply templates) · harbor
+- [CON-604](https://linear.app/ogen/issue/CON-604/harbor-ui-feedback-inbox-item-page-close-the-loop-dialogs-insights-and) Harbor UI: Feedback inbox, item page, close-the-loop dialogs, Insights and settings · harbor
+- [CON-605](https://linear.app/ogen/issue/CON-605/harbor-linear-create-issues-in-a-chosen-project-link-feedback-track) Harbor ↔ Linear: create issues in a chosen project, link feedback, track issue status by webhook · harbor
+- [CON-612](https://linear.app/ogen/issue/CON-612/api-campaign-language-supported-language-catalog-one-language-rule-in) API: campaign language — supported-language catalog, one language rule in every writing flow, language-change preview and per-request overrides · api
+- [CON-613](https://linear.app/ogen/issue/CON-613/ui-campaign-language-card-with-a-searchable-language-picker-change) UI: Campaign language card with a searchable language picker, change preview and confirm, language tag and mismatch notice; hide budget and currency · ui
+
+### Improvements
+
+- [CON-582](https://linear.app/ogen/issue/CON-582/keyboard-shortcuts-one-table-and-one-rule-drop-b-jkx-on-every-list) Keyboard shortcuts: one table and one rule, drop ⌘B, j/k/x on every list, section icons in the cheat sheet · ui
+- [CON-598](https://linear.app/ogen/issue/CON-598/api-the-plan-reads-return-each-tiers-display-name-so-a-rename-in) API: the plan reads return each tier's display name, so a rename in Harbor reaches the app · api
+
+### Fixes
+
+- [CON-514](https://linear.app/ogen/issue/CON-514/a-campaign-cant-run-without-an-end-date-evergreen-needs-only-a-start) A campaign can't run without an end date — evergreen needs only a start date · api
+- [CON-539](https://linear.app/ogen/issue/CON-539/theres-no-way-to-stop-idea-generation-for-something-i-upload) There's no way to stop idea generation for something I upload · api
+- [CON-540](https://linear.app/ogen/issue/CON-540/an-evergreen-campaign-gets-complex-launch-style-phases) An evergreen campaign gets complex launch-style phases · api
+- [CON-594](https://linear.app/ogen/issue/CON-594/api-assistant-shows-the-whole-post-as-a-strike-through-diff-after-a) API: assistant shows the whole post as a strike-through diff after a rewrite · api
+- [CON-595](https://linear.app/ogen/issue/CON-595/ui-the-posts-what-happened-card-drifts-from-con-562-123percent) UI: the post's "What happened" card drifts from CON-562 — 123% engagement rate, an unexplained missing band, a body-text lead sentence, no y-axis · ui
+- [CON-596](https://linear.app/ogen/issue/CON-596/api-engagement-rate-is-zernios-percentage-of-impressions-but-every) API: engagement_rate is Zernio's percentage of impressions, but every reader and the post's usual range treat it as a fraction of reach · api
+- [CON-599](https://linear.app/ogen/issue/CON-599/api-the-calendar-check-reports-gaps-in-the-past-and-counts-published) API: the calendar check reports gaps in the past, and counts published posts as nothing planned · api
+- [CON-608](https://linear.app/ogen/issue/CON-608/ui-turn-off-idea-generation-for-an-asset) UI: turn off idea generation for an asset · ui
+- [CON-609](https://linear.app/ogen/issue/CON-609/the-overview-treats-a-campaign-with-no-end-date-as-unfinished-setup) The Overview treats a campaign with no end date as unfinished setup · ui
+- [CON-610](https://linear.app/ogen/issue/CON-610/account-sync-can-rewrite-another-workspaces-social-account-when-zernio) Account sync can rewrite another workspace's social account when Zernio returns an ID that's already stored · api
+
+### Other
+
+- [`d3a80cb`](https://github.com/ogen-app/ogen/commit/d3a80cb7e8e6a93760140c7da0c1f8619fd90e3f) Add a write-prd agent skill: the PRD process without project specifics · api
+- [`fa004aa`](https://github.com/ogen-app/ogen/commit/fa004aa0f85335427b8ab408f82166e96332e9c0) Address review: the template's scope section points at Out of scope (section 15) · api
+
+### Builds
+
+| Service | Build |
+| --- | --- |
+| api | 1626 → 1693 |
+| harbor | 253 → 263 |
+| ui | 1070 → 1110 |
+
 ## Ogen 7
 
 ### Features
