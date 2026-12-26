@@ -1,5 +1,40 @@
 # Changelog
 
+## Ogen 9
+
+### Features
+
+- [CON-621](https://linear.app/ogen/issue/CON-621/api-connect-links-owners-send-a-public-link-so-an-accounts-owner) API: connect links — owners send a public link so an account's owner connects or reconnects a social account without an Ogen login · river-service, api
+- [CON-628](https://linear.app/ogen/issue/CON-628/connect-links-api-the-platform-list-says-which-accounts-the-expiry) Connect links API: the platform list says which accounts the expiry sweep flags, so Ask owner shows on an expiring account · api
+- [CON-629](https://linear.app/ogen/issue/CON-629/after-a-reconnect-an-accounts-connection-stage-stays-stale-until-the) After a reconnect, an account's connection stage stays stale until the next health sweep · river-service, api
+
+### Fixes
+
+- [CON-617](https://linear.app/ogen/issue/CON-617/onboarding-saving-the-brand-fails-with-the-run-has-no-proposal-waiting) Onboarding: saving the brand fails with "the run has no proposal waiting" after the gap questions are answered · api
+- [CON-618](https://linear.app/ogen/issue/CON-618/ui-setups-brand-step-keeps-following-its-read-through-a-refine-and) UI: setup's brand step keeps following its read through a refine, and never saves a superseded run · ui
+- [CON-627](https://linear.app/ogen/issue/CON-627/connect-links-api-the-done-page-notifications-ask-owner-and-the-picker) Connect links API: the done page, notifications, Ask owner and the picker are missing the names the UI shows · api
+- [CON-630](https://linear.app/ogen/issue/CON-630/connect-links-api-a-replace-names-the-link-it-replaces-so-a-race-cant) Connect links API: a replace names the link it replaces, so a race can't revoke a link the owner never saw · api
+
+### Other
+
+- [`4985ec8`](https://github.com/ogen-app/ui/commit/4985ec8508a4730d1e5d57d8a675df3af71ab904) Post editor: nothing typed is lost, and no autosave undoes a move (#362) · ui
+- [`c0fca1e`](https://github.com/ogen-app/ui/commit/c0fca1ed831ba63e12e8a1c3789b4aaa4f152660) Assets and ideas: one asset's text never lands on another (#363) · ui
+- [`ea956e0`](https://github.com/ogen-app/ui/commit/ea956e065afa4d812552f63e15e1b06287c3461d) Settings and dialogs: ask before dropping edits, keep focus inside (#364) · ui
+- [`b152115`](https://github.com/ogen-app/ui/commit/b15211556aef41ecb98207586cf83b33e8e273b7) Workspaces and accounts: nothing crosses from one to another (#367) · ui
+- [`8503d29`](https://github.com/ogen-app/ui/commit/8503d29393f8bf171cda5c422e23b11dd90fc5a2) Calendar days: a date reads the same in every timezone (#365) · ui
+- [`9026917`](https://github.com/ogen-app/ui/commit/9026917c17d0227c3aac49aeea322e0b3e32bfc0) Campaign screens: ticks, drawers and refused series (#366) · ui
+- [`539dd88`](https://github.com/ogen-app/ui/commit/539dd883701e9b085676e4e93bf1ea33a958640c) Assistant and help: a reply no longer pulls the reader down (#368) · ui
+- [`da1e9f1`](https://github.com/ogen-app/ui/commit/da1e9f1b2a947bb8ffab310850ad2fdf630f145a) Live updates, error toasts and onboarding (#369) · ui
+- [`e662baa`](https://github.com/ogen-app/ui/commit/e662baadb8c6c2cde0173ea57dc585ac6992e79e) Every string from the catalogue, in three languages (#370) · ui
+
+### Builds
+
+| Service | Build |
+| --- | --- |
+| river-service | 43 → 46 |
+| api | 1698 → 1720 |
+| ui | 1110 → 1122 |
+
 ## Ogen 8
 
 ### Features
