@@ -1,5 +1,77 @@
 # Changelog
 
+## Ogen 9
+
+### Features
+
+- [CON-600](https://linear.app/ogen/issue/CON-600/feedback-api-in-app-form-attachments-your-feedback-prompts-and) Feedback API: in-app form, attachments, Your feedback, prompts and Assistant thumbs · river-service
+- [CON-601](https://linear.app/ogen/issue/CON-601/feedback-admin-grpc-feedbackadminservice-for-harbor-triage-replies) Feedback admin gRPC: FeedbackAdminService for Harbor (triage, replies, notifications, Linear snapshot, Insights) · river-service
+- [CON-621](https://linear.app/ogen/issue/CON-621/api-connect-links-owners-send-a-public-link-so-an-accounts-owner) API: connect links — owners send a public link so an account's owner connects or reconnects a social account without an Ogen login · river-service, api
+- [CON-623](https://linear.app/ogen/issue/CON-623/ui-connect-links-send-a-link-in-connect-sent-links-card-ask-owner) UI: connect links — "send a link" in Connect, Sent links card, Ask owner, public /connect pages, notifications · ui
+- [CON-628](https://linear.app/ogen/issue/CON-628/connect-links-api-the-platform-list-says-which-accounts-the-expiry) Connect links API: the platform list says which accounts the expiry sweep flags, so Ask owner shows on an expiring account · api
+- [CON-629](https://linear.app/ogen/issue/CON-629/after-a-reconnect-an-accounts-connection-stage-stays-stale-until-the) After a reconnect, an account's connection stage stays stale until the next health sweep · river-service, api
+- [CON-632](https://linear.app/ogen/issue/CON-632/api-sets-data-model-backfill-from-clone-chains-clone-can-link-set) API: sets — data model, backfill from clone chains, clone can link, set summary on every post read · api
+- [CON-633](https://linear.app/ogen/issue/CON-633/api-sets-link-unlink-make-original-delete-hand-over-suggestions) API: sets — link, unlink, make original, delete hand-over, suggestions, adaptations filter, shift a set · api
+- [CON-634](https://linear.app/ogen/issue/CON-634/api-adapt-to-several-platforms-at-once-and-keep-adaptations-in-step) API: adapt to several platforms at once, and keep adaptations in step with the original · api
+- [CON-635](https://linear.app/ogen/issue/CON-635/api-analytics-by-set-totals-and-per-platform-comparison-performers-by) API: analytics by set — totals and per-platform comparison, performers by message, message × platform grid · api
+- [CON-636](https://linear.app/ogen/issue/CON-636/api-the-post-assistant-works-on-the-whole-message-adapt-everywhere-how) API: the post assistant works on the whole message — adapt everywhere, how it did everywhere, carry an edit over · api
+- [CON-637](https://linear.app/ogen/issue/CON-637/ui-the-calendar-keeps-an-original-and-its-adaptations-together-the) UI: the calendar keeps an original and its adaptations together (the Linear way) · ui
+- [CON-638](https://linear.app/ogen/issue/CON-638/ui-move-an-original-and-its-adaptations-together-on-the-calendar) UI: move an original and its adaptations together on the calendar · ui
+- [CON-639](https://linear.app/ogen/issue/CON-639/ui-post-screen-moves-between-the-versions-adapt-replaces-duplicate) UI: post screen moves between the versions; Adapt replaces Duplicate; adapt to several platforms; link a post · ui
+- [CON-640](https://linear.app/ogen/issue/CON-640/ui-posts-list-folds-an-original-and-its-adaptations-into-one-row) UI: posts list folds an original and its adaptations into one row; Adaptations filter · ui
+- [CON-641](https://linear.app/ogen/issue/CON-641/ui-analytics-measures-a-message-across-platforms) UI: analytics measures a message across platforms · ui
+- [CON-642](https://linear.app/ogen/issue/CON-642/ui-the-post-assistant-shows-answers-and-proposals-for-the-whole) UI: the post assistant shows answers and proposals for the whole message · ui
+- [CON-652](https://linear.app/ogen/issue/CON-652/ui-whats-new-in-the-help-menu-reading-releases-from-sanity-with-an) UI: "What's new" in the Help menu, reading releases from Sanity, with an unread dot · ui
+- [CON-660](https://linear.app/ogen/issue/CON-660/api-audience-and-consent-contacts-topics-per-topic-unsubscribe-lists) API: audience and consent — contacts, topics, per-topic unsubscribe, lists, segments and CSV import · river-service, api
+- [CON-662](https://linear.app/ogen/issue/CON-662/harbor-audience-contacts-topics-suppressions-lists-segments-and-csv) Harbor: Audience — contacts, topics, suppressions, lists, segments and CSV import · harbor
+- [CON-663](https://linear.app/ogen/issue/CON-663/api-broadcasts-go-renderer-for-blocknote-content-scheduling-and) API: broadcasts — Go renderer for BlockNote content, scheduling and dispatch, report, Sent log and "New from release" · river-service, api
+- [CON-664](https://linear.app/ogen/issue/CON-664/harbor-broadcasts-blocknote-composer-with-ogen-blocks-and-images) Harbor: Broadcasts — BlockNote composer with Ogen blocks and images, review and schedule, report and Sent log · harbor
+- [CON-665](https://linear.app/ogen/issue/CON-665/api-journeys-onboarding-emails-as-data-chained-steps-with-skip-and) API: journeys — onboarding emails as data, chained steps with skip and exit rules, versions and pause · river-service, api
+- [CON-666](https://linear.app/ogen/issue/CON-666/harbor-journeys-list-flow-editor-with-per-step-numbers-people-and) Harbor: Journeys — list, flow editor with per-step numbers, people and versions · harbor
+
+### Improvements
+
+- [CON-668](https://linear.app/ogen/issue/CON-668/api-who-changed-the-original-and-which-paragraph-for-the-behind-notice) API: who changed the original and which paragraph, for the behind notice on the post screen (from #377 review) · api
+- [CON-669](https://linear.app/ogen/issue/CON-669/api-interactions-with-link-clicks-and-lone-message-accounts-for) API: interactions with link clicks and lone-message accounts for message analytics (from #378 review) · api
+- [CON-670](https://linear.app/ogen/issue/CON-670/api-plan-limit-402-pinterest-image-skip-and-step-counts-for-assistant) API: plan-limit 402, Pinterest image skip and step counts for assistant adaptations (from #379 review) · api
+- [CON-671](https://linear.app/ogen/issue/CON-671/ui-fixes-calendar-hover-card-peek-and-shortcut-keys-back-to-the) UI fixes: calendar hover card, peek and shortcut keys back to the mockups (from #374 review) · ui
+- [CON-672](https://linear.app/ogen/issue/CON-672/ui-fixes-moving-an-original-with-its-adaptations-back-to-the-mockups) UI fixes: moving an original with its adaptations back to the mockups (from #375 review) · ui
+- [CON-673](https://linear.app/ogen/issue/CON-673/ui-fixes-posts-list-folding-and-selection-bar-back-to-the-mockups-from) UI fixes: posts list folding and selection bar back to the mockups (from #376 review) · ui
+- [CON-674](https://linear.app/ogen/issue/CON-674/ui-fixes-post-screen-strip-behind-notice-and-adapt-back-to-the-mockups) UI fixes: post screen strip, behind notice and Adapt back to the mockups (from #377 review) · ui
+- [CON-675](https://linear.app/ogen/issue/CON-675/ui-fixes-message-analytics-across-platforms-back-to-the-mockups-from) UI fixes: message analytics across platforms back to the mockups (from #378 review) · ui
+- [CON-676](https://linear.app/ogen/issue/CON-676/ui-fixes-assistant-adapt-stats-and-carry-over-back-to-the-mockups-from) UI fixes: assistant adapt, stats and carry-over back to the mockups (from #379 review) · ui
+
+### Fixes
+
+- [CON-617](https://linear.app/ogen/issue/CON-617/onboarding-saving-the-brand-fails-with-the-run-has-no-proposal-waiting) Onboarding: saving the brand fails with "the run has no proposal waiting" after the gap questions are answered · api
+- [CON-618](https://linear.app/ogen/issue/CON-618/ui-setups-brand-step-keeps-following-its-read-through-a-refine-and) UI: setup's brand step keeps following its read through a refine, and never saves a superseded run · ui
+- [CON-627](https://linear.app/ogen/issue/CON-627/connect-links-api-the-done-page-notifications-ask-owner-and-the-picker) Connect links API: the done page, notifications, Ask owner and the picker are missing the names the UI shows · api
+- [CON-630](https://linear.app/ogen/issue/CON-630/connect-links-api-a-replace-names-the-link-it-replaces-so-a-race-cant) Connect links API: a replace names the link it replaces, so a race can't revoke a link the owner never saw · api
+
+### Other
+
+- [CON-657](https://linear.app/ogen/issue/CON-657/api-adapts-thread-too-long-rows-and-keep-on-a-post-in-step-dont-match) API: adapt's thread_too_long rows and keep on a post in step don't match the CON-639 contract · api
+- [CON-658](https://linear.app/ogen/issue/CON-658/api-a-one-post-message-row-in-performersgroupmessage-carries-its) API: a one-post message row in performers?group=message carries its account and reach · api
+- [CON-667](https://linear.app/ogen/issue/CON-667/api-carry-over-failures-as-codes-and-a-re-offered-card-keeps-what-it) API: carry-over failures as codes, and a re-offered card keeps what it skipped · api
+- [`4985ec8`](https://github.com/ogen-app/ui/commit/4985ec8508a4730d1e5d57d8a675df3af71ab904) Post editor: nothing typed is lost, and no autosave undoes a move (#362) · ui
+- [`c0fca1e`](https://github.com/ogen-app/ui/commit/c0fca1ed831ba63e12e8a1c3789b4aaa4f152660) Assets and ideas: one asset's text never lands on another (#363) · ui
+- [`ea956e0`](https://github.com/ogen-app/ui/commit/ea956e065afa4d812552f63e15e1b06287c3461d) Settings and dialogs: ask before dropping edits, keep focus inside (#364) · ui
+- [`b152115`](https://github.com/ogen-app/ui/commit/b15211556aef41ecb98207586cf83b33e8e273b7) Workspaces and accounts: nothing crosses from one to another (#367) · ui
+- [`8503d29`](https://github.com/ogen-app/ui/commit/8503d29393f8bf171cda5c422e23b11dd90fc5a2) Calendar days: a date reads the same in every timezone (#365) · ui
+- [`9026917`](https://github.com/ogen-app/ui/commit/9026917c17d0227c3aac49aeea322e0b3e32bfc0) Campaign screens: ticks, drawers and refused series (#366) · ui
+- [`539dd88`](https://github.com/ogen-app/ui/commit/539dd883701e9b085676e4e93bf1ea33a958640c) Assistant and help: a reply no longer pulls the reader down (#368) · ui
+- [`da1e9f1`](https://github.com/ogen-app/ui/commit/da1e9f1b2a947bb8ffab310850ad2fdf630f145a) Live updates, error toasts and onboarding (#369) · ui
+- [`e662baa`](https://github.com/ogen-app/ui/commit/e662baadb8c6c2cde0173ea57dc585ac6992e79e) Every string from the catalogue, in three languages (#370) · ui
+
+### Builds
+
+| Service | Build |
+| --- | --- |
+| river-service | 43 → 52 |
+| api | 1698 → 1785 |
+| harbor | 263 → 281 |
+| ui | 1110 → 1210 |
+
 ## Ogen 8
 
 ### Features
